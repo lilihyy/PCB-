@@ -1,0 +1,16 @@
+# 数据集文件不随项目上传；按 datasets/README.md 放置后使用。
+path: ../datasets/raw/bare_board
+train: train/images
+val: vaild/images
+test: test/images
+nc: 9
+names:
+  0: insufficient_solder
+  1: excess_solder
+  2: solder_bridge
+  3: solder_void
+  4: missing_component
+  5: shifted_component
+  6: burn
+  7: physical_damage
+  8: oxidation
